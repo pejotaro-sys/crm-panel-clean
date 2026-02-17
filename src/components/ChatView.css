@@ -1,0 +1,67 @@
+.chat-container {
+  background: white;
+  border-radius: 10px;
+  height: calc(100vh - 120px);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Área de mensajes */
+.chat-messages {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* Mensaje enviado por el usuario */
+.message-out {
+  background: #b30000;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  max-width: 60%;
+  align-self: flex-end;
+}
+
+/* Mensaje recibido */
+.message-in {
+  background: #f1f1f1;
+  color: #333;
+  padding: 10px 14px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  max-width: 60%;
+  align-self: flex-start;
+}
+
+/* Input */
+.chat-input-area {
+  padding: 15px;
+  border-top: 1px solid #ddd;
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.chat-send-btn {
+  background: #b30000;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.chat-send-btn:hover {
+  background: #990000;
+}
